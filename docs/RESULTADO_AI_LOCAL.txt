@@ -1,0 +1,19 @@
+test_abreviacoes (test_ai_sprint09.TestAISprint09.test_abreviacoes) ... ok
+test_baixo (test_ai_sprint09.TestAISprint09.test_baixo) ... ok
+test_bloqueio_escrita (test_ai_sprint09.TestAISprint09.test_bloqueio_escrita) ... ok
+test_cobertura (test_ai_sprint09.TestAISprint09.test_cobertura) ... ok
+test_consumo (test_ai_sprint09.TestAISprint09.test_consumo) ... ok
+test_historico (test_ai_sprint09.TestAISprint09.test_historico) ... ok
+test_intencoes (test_ai_sprint09.TestAISprint09.test_intencoes) ... ok
+test_nao_cria_movimentacao (test_ai_sprint09.TestAISprint09.test_nao_cria_movimentacao) ... ok
+test_parados (test_ai_sprint09.TestAISprint09.test_parados) ... ok
+test_ranking (test_ai_sprint09.TestAISprint09.test_ranking) ... ok
+test_reposicao (test_ai_sprint09.TestAISprint09.test_reposicao) ... ok
+test_reposicao_sem_acento (test_ai_sprint09.TestAISprint09.test_reposicao_sem_acento) ... ok
+test_valor (test_ai_sprint09.TestAISprint09.test_valor) ... ok
+test_zerados (test_ai_sprint09.TestAISprint09.test_zerados) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.127s
+
+OK

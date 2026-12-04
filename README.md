@@ -1,4 +1,4 @@
-# EasyStock — Release Candidate 1 (Sprint 10)
+# EasyStock — RC1 | documentação Sprint 11
 
 Sistema web de gestão de estoque para pequenos estabelecimentos. Centraliza produtos, categorias, movimentações, histórico, indicadores, relatórios PDF/CSV e usuários. O EasyStock AI Local interpreta consultas e calcula consumo, cobertura, ranking e recomendações de reposição, sem alterar o banco.
 
@@ -33,3 +33,8 @@ Variáveis opcionais: `SECRET_KEY` (segredo forte para manter sessões entre rei
 Willian Barbosa Vasconcelos — Ciência da Computação, UNINASSAU, turma 8NA — Scrum Master e desenvolvedor.
 
 Repositório: https://github.com/Willvsc/EasyStock
+
+## Manuais e documentação
+- [Manual do Usuário](docs/MANUAL_USUARIO.pdf)
+- [Manual Técnico](docs/MANUAL_TECNICO.pdf)
+- [Registro de validação](docs/VALIDACAO_FINAL.md)

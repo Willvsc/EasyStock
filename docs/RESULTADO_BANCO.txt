@@ -1,0 +1,11 @@
+Integridade: [('ok',)] 
+Chaves estrangeiras: []
+perfil 3
+usuario 4
+categorias 12
+produtos 7
+movimentacoes 88
+relatorios_arquivados 4
+Registros inválidos: 0 
+FK movimentacoes.usuario_id: True
+OK
