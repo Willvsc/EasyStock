@@ -4971,7 +4971,8 @@ const erroNovoUsuario =
     document.getElementById("erroNovoUsuario");
 
 
-function abrirModalNovoUsuario() {
+
+async function abrirModalNovoUsuario() {
 
     if (!modalNovoUsuario) {
         return;
@@ -4988,6 +4989,9 @@ function abrirModalNovoUsuario() {
     }
 
     modalNovoUsuario.style.display = "flex";
+
+    // Carrega os perfis disponíveis no banco
+    await carregarPerfisUsuario();
 
     const campoNome =
         document.getElementById("novoUsuarioNome");
